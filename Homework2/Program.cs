@@ -69,7 +69,7 @@
 
             if (grades[i] >= 60) {
 
-                Console.WriteLine($"{names[i]} passed with a score of {grades[i]}");
+                Console.WriteLine($"{names[i]}: {grades[i]}");
 
             }
 
